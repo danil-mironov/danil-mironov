@@ -1,8 +1,9 @@
 ### Hi, I'm Danil 👋
 
 **Senior Android Engineer** · 5+ years building social, messaging and telemedicine apps in Kotlin,
-Jetpack Compose and Kotlin Multiplatform. I own features end to end, from architecture to
-release, and keep the codebase fast, tested and healthy. Daily user of AI coding agents.
+Jetpack Compose and Kotlin Multiplatform. Currently Android stream lead of a messenger team.
+I own features end to end, from architecture to release, and keep the codebase fast, tested and
+healthy. Daily user of AI coding agents.
 
 📍 UTC+1 · open to remote work ·
 [LinkedIn](https://www.linkedin.com/in/danil-mironov/) ·
@@ -44,7 +45,8 @@ release, and keep the codebase fast, tested and healthy. Daily user of AI coding
 - **Plus8Soft** — Android Developer, Oct 2021 – Apr 2023. Telemedicine app for Mexico on
   Kotlin Multiplatform with business logic shared between Android and iOS: Stripe and OXXO
   payments with 3-D Secure, video consultations on WebRTC, an AI assistant that matches patients
-  with doctors, biometric sign-in. Mentored a junior Android developer.
+  with doctors, biometric sign-in. Mentored a junior Android developer:
+  onboarding, code reviews and pair programming.
 
 #### 🧪 Side projects
 
