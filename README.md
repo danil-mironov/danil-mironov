@@ -57,4 +57,5 @@ healthy. Daily user of AI coding agents.
 
 #### 🎓 Education
 
-Bauman Moscow State Technical University, 2021 — Information Systems and Technologies.
+- ITMO University, 2021 – 2023 — Master's degree, Institute of Applied Computer Science.
+- Bauman Moscow State Technical University, 2021 — Bachelor's degree, Information Systems and Technologies.
