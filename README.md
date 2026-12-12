@@ -37,12 +37,12 @@ healthy. Daily user of AI coding agents.
 
 #### 💼 Experience
 
-- **Meera** — Android Stream Lead (Messenger), Apr 2023 – present. Social network and messenger,
+- **[Meera](https://meera.me)** — Android Stream Lead (Messenger), Apr 2023 – present. Social network and messenger,
   1M+ installs: private-messenger chat core (WebSocket, offline-first Room cache), video messages,
   media keyboard, calls, performance, build speed, test automation and AI-assisted code review.
   New screens in Jetpack Compose; legacy XML screens migrated step by step behind screenshot and
   UI tests.
-- **Plus8Soft** — Android Developer, Oct 2021 – Apr 2023. Telemedicine app for Mexico on
+- **[Plus8Soft](https://plus8soft.com)** — Android Developer, Oct 2021 – Apr 2023. Telemedicine app for Mexico on
   Kotlin Multiplatform with business logic shared between Android and iOS: Stripe and OXXO
   payments with 3-D Secure, video consultations on WebRTC, an AI assistant that matches patients
   with doctors, biometric sign-in. Mentored a junior Android developer:
