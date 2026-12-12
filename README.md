@@ -42,7 +42,7 @@ healthy. Daily user of AI coding agents.
   media keyboard, calls, performance, build speed, test automation and AI-assisted code review.
   New screens in Jetpack Compose; legacy XML screens migrated step by step behind screenshot and
   UI tests.
-- **[Plus8Soft](https://plus8soft.com)** — Senior Android Engineer, Oct 2021 – Apr 2023 (1 yr 7 mos). Telemedicine app for Mexico on
+- **[Plus8Soft](https://plus8soft.com)** — Android Engineer, Oct 2021 – Apr 2023 (1 yr 7 mos). Telemedicine app for Mexico on
   Kotlin Multiplatform with business logic shared between Android and iOS: Stripe and OXXO
   payments with 3-D Secure, video consultations on WebRTC, an AI assistant that matches patients
   with doctors, biometric sign-in. Mentored a junior Android developer:
