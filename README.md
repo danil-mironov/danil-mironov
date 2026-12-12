@@ -1,7 +1,7 @@
 ### Hi, I'm Danil 👋
 
 **Senior Android Engineer** · 5+ years building social, messaging and telemedicine apps in Kotlin,
-Jetpack Compose and Kotlin Multiplatform. Currently Android stream lead of a messenger team.
+Jetpack Compose and Kotlin Multiplatform. Currently on the messenger team of a social app with 1M+ installs.
 I own features end to end, from architecture to release, and keep the codebase fast, tested and
 healthy. Daily user of AI coding agents.
 
@@ -37,7 +37,7 @@ healthy. Daily user of AI coding agents.
 
 #### 💼 Experience
 
-- **[Meera](https://meera.me)** — Android Stream Lead / Senior Android Engineer (Messenger), Apr 2023 – present (3 yrs 9 mos). Social network and messenger,
+- **[Meera](https://meera.me)** — Senior Android Engineer (Messenger), Apr 2023 – present (3 yrs 9 mos). Social network and messenger,
   1M+ installs: private-messenger chat core (WebSocket, offline-first Room cache), video messages,
   media keyboard, calls, performance, build speed, test automation and AI-assisted code review.
   New screens in Jetpack Compose; legacy XML screens migrated step by step behind screenshot and
