@@ -5,7 +5,7 @@ Jetpack Compose and Kotlin Multiplatform. Currently Android stream lead of a mes
 I own features end to end, from architecture to release, and keep the codebase fast, tested and
 healthy. Daily user of AI coding agents.
 
-📍 UTC+1 · open to remote work ·
+📍 UTC+1 · open to remote, hybrid and on-site work ·
 [LinkedIn](https://www.linkedin.com/in/danil-mironov/) ·
 [danil.mironov.mail@gmail.com](mailto:danil.mironov.mail@gmail.com)
 
